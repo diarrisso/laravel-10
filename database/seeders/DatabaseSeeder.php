@@ -12,7 +12,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-         \App\Models\Customer::factory(15)->create();
+         \App\Models\Categorie::factory(15)->create();
 
         // \App\Models\User::factory()->create([
         //     'name' => 'Test User',

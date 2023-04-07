@@ -25,12 +25,19 @@ const showingNavigationDropdown = ref(false);
                                         class="block h-9 w-auto fill-current text-gray-800"
                                     />
                                 </Link>
+
                             </div>
 
                             <!-- Navigation Links -->
                             <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
                                 <NavLink :href="route('dashboard')" :active="route().current('dashboard')">
                                     Dashboard
+                                </NavLink>
+                                <NavLink :href="route('categories.index')" :active="route().current('categories.index')">
+                                  Categorties
+                                </NavLink>
+                                <NavLink :href="route('angebote.index')" :active="route().current('annonces.index')">
+                                    Angebote
                                 </NavLink>
                             </div>
                         </div>

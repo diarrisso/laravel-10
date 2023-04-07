@@ -6,7 +6,7 @@ import CustomerIndex from "../components/CustomerIndex";
     const routes = [
         {
             path: '/dashboard',
-            name: 'customers.index',
+            name: '',
             component: CustomerIndex
         }
     ];
