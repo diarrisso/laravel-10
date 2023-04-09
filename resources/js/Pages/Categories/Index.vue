@@ -47,6 +47,7 @@ defineProps({
                             <th scope="col" class="px-6 py-3">
                                 name
                             </th>
+
                         </tr>
                         </thead>
                         <tbody>
